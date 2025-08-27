@@ -1,0 +1,7 @@
+{
+  "routes": {
+    "/characters-Angular": {},
+    "/characters-Angular/about": {},
+    "/characters-Angular/home": {}
+  }
+}
