@@ -1,0 +1,34 @@
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/">Characters</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+      aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" >Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" >About</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <div class="row g-4">
+    <div class="col-sm-6 col-md-4 col-lg-3" *ngFor="let person of persons">
+      <div class="card h-100 text-center shadow-sm">
+        <img [src]="person.images.sm" class="card-img-top" alt="{{person.alterEgos}}">
+        <div class="card-body">
+          <h5 class="card-title"> Name: {{ person.name }}</h5>
+          <p class="card-text text-muted">Gender: {{ person.appearance.gender }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
